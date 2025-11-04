@@ -1,0 +1,21 @@
+{
+    "compilerOptions": {
+      "target": "es2018",
+      "module": "commonjs",
+      "noUnusedLocals": true,
+      "noImplicitReturns": false,
+      "noFallthroughCasesInSwitch": true,
+      "allowSyntheticDefaultImports": true,
+      "esModuleInterop": true,
+      "experimentalDecorators": true,
+      "emitDecoratorMetadata": true,
+      "resolveJsonModule": true,
+      "baseUrl": ".",    
+      "outDir": "./build",                                   /* Specify an output folder for all emitted files. */
+    
+    },
+    "include": [
+      "./**/*",
+    ]
+  }
+  
